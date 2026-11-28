@@ -434,6 +434,25 @@ export const GALLERIES = [
      "vi": "assets/giong/vi-916c084b9611.mp3",
      "en": "assets/giong/en-669159cdacb5.mp3"
     }
+   },
+   {
+    "src": "assets/tranh/g2/9a5fddcd86c8.jpg",
+    "full": "assets/tranh/g2/9a5fddcd86c8-lon.jpg",
+    "w": 707,
+    "h": 501,
+    "goc": "nguon-anh/g2/20261128-212248-15. Địa điểm dấu máy bay tại sân bay Phượng Hoàng.jpg",
+    "title": "Địa điểm giấu máy bay tại sân bay Phượng Hoàng",
+    "vi": [
+     "Đây là khu vực ụ đất kiên cố từng được dùng để cất giấu và ngụy trang máy bay quân sự tại sân bay Phượng Hoàng (Đăk Tô – Tân Cảnh). Hệ thống công sự bao bọc này đóng vai trò như lá chắn bảo vệ phương tiện không quân của đối phương trước các đợt tập kích hỏa lực. Trong chiến dịch Xuân – Hè năm 1972, toàn bộ khu vực sân bay chiến lược này đã bị quân giải phóng tiến công và làm chủ hoàn toàn."
+    ],
+    "en": [
+     "This fortified earthen revetment was used to shelter and camouflage military aircraft at Phuong Hoang Airfield (Dak To – Tan Canh). Surrounding blast walls served as a defensive shield to protect enemy air assets from incoming artillery fire. During the 1972 Spring–Summer Offensive, this entire strategic airfield was overrun and captured by liberation forces."
+    ],
+    "credit": "Ảnh do Bảo tàng Kon Tum cung cấp",
+    "audio": {
+     "vi": "assets/giong/vi-1e16cbf4e605.mp3",
+     "en": "assets/giong/en-6ad804f7e96f.mp3"
+    }
    }
   ]
  },
