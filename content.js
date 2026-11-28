@@ -415,6 +415,25 @@ export const GALLERIES = [
      "vi": "assets/giong/vi-ee735ea69ce9.mp3",
      "en": "assets/giong/en-7aa338ab9ab8.mp3"
     }
+   },
+   {
+    "src": "assets/tranh/g2/b01da283c329.jpg",
+    "full": "assets/tranh/g2/b01da283c329-lon.jpg",
+    "w": 1024,
+    "h": 691,
+    "goc": "nguon-anh/g2/20261128-211502-14.Địa điểm ta bắn cháy chiếc xe tăng địch đầu tiên tại cổng căn cứ.jpg",
+    "title": "Địa điểm ta bắn cháy chiếc xe tăng địch đầu tiên tại cổng căn cứ lúc 8h sáng ngày 23 tháng 4 năm 1972.",
+    "vi": [
+     "Đây là khu vực cổng căn cứ E42 (Đăk Tô – Tân Cảnh), nơi quân ta bắn cháy chiếc xe tăng địch đầu tiên vào lúc 8 giờ sáng ngày 23/4/1972. Chiến công mở màn quả cảm này đã giáng đòn phủ đầu mạnh mẽ vào tuyến phòng thủ của đối phương, tạo khí thế tiến công áp đảo giúp quân ta giải phóng hoàn toàn cứ điểm."
+    ],
+    "en": [
+     "This is the gate area of Base E42 (Đăk Tô – Tân Cảnh), where liberation forces destroyed the very first enemy tank at 8:00 AM on April 23, 1972. This courageous opening victory dealt a decisive blow to the enemy's defense line, creating powerful momentum for the complete liberation of the stronghold."
+    ],
+    "credit": "Ảnh do Bảo tàng Kon Tum cung cấp",
+    "audio": {
+     "vi": "assets/giong/vi-916c084b9611.mp3",
+     "en": "assets/giong/en-669159cdacb5.mp3"
+    }
    }
   ]
  },
@@ -852,6 +871,7 @@ export const GALLERIES = [
     ],
     "credit": "Ảnh học sinh chụp",
     "audio": {
+     "vi": "assets/giong/vi-7f09bec32ffe.mp3",
      "en": "assets/giong/en-51911079e63d.mp3"
     }
    },
