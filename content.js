@@ -19,6 +19,7 @@ export const GALLERIES = [
     ],
     "credit": "Ảnh do Bảo tàng Kon Tum cung cấp",
     "audio": {
+     "vi": "assets/giong/vi-35024ec136b2.mp3",
      "en": "assets/giong/en-28f70dffa237.mp3"
     }
    },
@@ -486,15 +487,14 @@ export const GALLERIES = [
     "goc": "nguon-anh/g3/02-02. Xe tăng 377.jpg",
     "title": "Xe tăng 377",
     "vi": [
-     "Xe tăng T59, Hiệu 377, được công nhận bảo vật quốc gia theo Quyết định số 41/QĐ_TTg, Hà Nội ngày 30 tháng 01 năm 2023. Kíp xe 377 gồm bốn chiến sĩ: Trung đội trưởng Nguyễn Nhân Triển, lái xe Cao Trần Vịnh cùng hai pháo thủ Hoàng Văn Ái và Nguyễn Đắc Lượng đã kiên cường chiến đấu độc lập giữa vòng vây hỏa lực dày đặc của đối phương, cả bốn người lính anh dũng hy sinh ngay trên vị trí chiến đấu trong chiến dịch ĐăkTô- Tân Cảnh (24-4-1972)."
+     "Xe tăng T59, Hiệu 377, được công nhận bảo vật quốc gia theo Quyết định số 41/QĐ_TTg, Hà Nội ngày 30 tháng 01 năm 2023. Kíp xe 377 gồm bốn chiến sĩ: Trung đội trưởng Nguyễn Nhân Triển, lái xe Trần Quang Vịnh cùng hai pháo thủ Hoàng Văn Ái và Nguyễn Đắc Lượng đã kiên cường chiến đấu độc lập giữa vòng vây hỏa lực dày đặc của đối phương, cả bốn người lính anh dũng hy sinh ngay trên vị trí chiến đấu trong chiến dịch ĐăkTô- Tân Cảnh (24-4-1972)."
     ],
     "en": [
-     "T-59 Tank, No. 377, was recognized as a National Treasure under Decision No. 41/QĐ-TTg, issued in Hanoi on January 30, 2023. The crew of Tank 377—comprising four soldiers: Platoon Leader Nguyễn Nhân Triển, driver Cao Trần Vịnh, and gunners Hoàng Văn Ái and Nguyễn Đắc Lượng—resolutely fought single-handedly amidst dense enemy fire; all four soldiers heroically sacrificed their lives right at their combat posts during the Đăk Tô – Tân Cảnh campaign (April 24, 1972)."
+     "T-59 Tank, No. 377, was recognized as a National Treasure under Decision No. 41/QĐ-TTg, issued in Hanoi on January 30, 2023. The crew of Tank 377—comprising four soldiers: Platoon Leader Nguyễn Nhân Triển, driver Trần Quang Vịnh, and gunners Hoàng Văn Ái and Nguyễn Đắc Lượng—resolutely fought single-handedly amidst dense enemy fire; all four soldiers heroically sacrificed their lives right at their combat posts during the Đăk Tô – Tân Cảnh campaign (April 24, 1972)."
     ],
     "credit": "Ảnh do học sinh chụp",
     "audio": {
-     "vi": "assets/giong/vi-b81ffd0d2400.mp3",
-     "en": "assets/giong/en-34d5dab3a465.mp3"
+     "en": "assets/giong/en-2d6790a1ef0e.mp3"
     }
    },
    {
