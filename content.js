@@ -505,15 +505,14 @@ export const GALLERIES = [
     "goc": "nguon-anh/g3/03-03. Hiện vật của các chiến sĩ trong kíp tăng 377.jpg",
     "title": "Hiện vật của các chiến sĩ trong kíp tăng 377",
     "vi": [
-     "Góc trưng bày tái hiện trang sử hào hùng của kíp xe tăng PT-76 mang số hiệu 377 thuộc Tiểu đoàn 297 trong Chiến dịch Bắc Tây Nguyên năm 1972.. Phía trên là bằng tuyên dương Anh hùng Lực lượng vũ trang nhân dân cùng chân dung 4 chiến sĩ Nguyễn Nhân Triển, Cao Trần Vịnh, Hoàng Văn Ái và Nguyễn Đắc Lượng; ở giữa là lược đồ hoạt động của 28 xe tăng, thiết giáp suốt chiến dịch; và trong tủ kính phía dưới là những kỷ vật thiêng liêng còn lưu giữ được gồm tấm khăn vải, mảnh xác xe tăng, chiếc bi-đông cùng những trang sổ tay của các anh trước khi anh dũng hy sinh sau khi bắn cháy 7 xe tăng địch tại Đắk Tô 2 ngày 24/4/1972."
+     "Góc trưng bày tái hiện trang sử hào hùng của kíp xe tăng T59 mang số hiệu 377 thuộc Tiểu đoàn 297 trong Chiến dịch Bắc Tây Nguyên năm 1972.. Phía trên là bằng tuyên dương Anh hùng Lực lượng vũ trang nhân dân cùng chân dung 4 chiến sĩ Nguyễn Nhân Triển, Trần Quang Vịnh, Hoàng Văn Ái và Nguyễn Đắc Lượng; ở giữa là lược đồ hoạt động của 28 xe tăng, thiết giáp suốt chiến dịch; và trong tủ kính phía dưới là những kỷ vật thiêng liêng còn lưu giữ được gồm tấm khăn vải, mảnh xác xe tăng, chiếc bi-đông cùng những trang sổ tay của các anh trước khi anh dũng hy sinh sau khi bắn cháy 7 xe tăng địch tại Đắk Tô 2 ngày 24/4/1972."
     ],
     "en": [
-     "This exhibition corner recreates the heroic chapter of the PT-76 tank No. 377 crew of the 297th Battalion during the 1972 Northern Central Highlands Campaign. Above are the certificate conferring the title Hero of the People's Armed Forces and the portraits of the four soldiers—Nguyễn Nhân Triển, Cao Trần Vịnh, Hoàng Văn Ái, and Nguyễn Đắc Lượng; in the center is the operational map tracking 28 tanks and armored vehicles throughout the campaign; and in the glass case below are the sacred relics preserved from the battlefield—a cloth towel, fragments of the tank's wreckage, a canteen, and the soldiers' notebooks—before they heroically sacrificed their lives after knocking out seven enemy tanks at Đắk Tô 2 on April 24, 1972."
+     "This exhibition corner recreates the heroic chapter of the T59 tank No. 377 crew of the 297th Battalion during the 1972 Northern Central Highlands Campaign. Above are the certificate conferring the title Hero of the People's Armed Forces and the portraits of the four soldiers—Nguyễn Nhân Triển, Cao Trần Vịnh, Hoàng Văn Ái, and Nguyễn Đắc Lượng; in the center is the operational map tracking 28 tanks and armored vehicles throughout the campaign; and in the glass case below are the sacred relics preserved from the battlefield—a cloth towel, fragments of the tank's wreckage, a canteen, and the soldiers' notebooks—before they heroically sacrificed their lives after knocking out seven enemy tanks at Đắk Tô 2 on April 24, 1972."
     ],
     "credit": "Ảnh chụp lại ở Nhà trưng bày di tích chiến thắng Đăk Tô - Tân Cảnh",
     "audio": {
-     "vi": "assets/giong/vi-88b51f3bffac.mp3",
-     "en": "assets/giong/en-f67f5a4f481f.mp3"
+     "en": "assets/giong/en-49cb410a98b1.mp3"
     }
    },
    {
@@ -619,15 +618,14 @@ export const GALLERIES = [
     "goc": "nguon-anh/g3/10-09. Sổ học chính trị và bi đông.png",
     "title": "Sổ học chính trị và bi đông",
     "vi": [
-     "Bi đông và sổ học tập chính trị của Trung đội trưởng Nguyễn Nhân Triển – Ảnh tư liệu BT Tăng Thiết Giáp."
+     "Bi đông và sổ học tập chính trị của Trung đội trưởng Nguyễn Nhân Triển ."
     ],
     "en": [
-     "Canteen and political study notebook of Platoon Leader Nguyễn Nhân Triển – Archival photo from the Armored Forces Museum."
+     "Canteen and political study notebook of Platoon Leader Nguyễn Nhân Triển."
     ],
     "credit": "Ảnh tư liệu Bảo tàng Tăng thiết giáp",
     "audio": {
-     "vi": "assets/giong/vi-ca69d4dd866e.mp3",
-     "en": "assets/giong/en-f6e6bcdb14ba.mp3"
+     "en": "assets/giong/en-afe74eff596e.mp3"
     }
    },
    {
@@ -638,15 +636,14 @@ export const GALLERIES = [
     "goc": "nguon-anh/g3/11-11. Lá thư cuối cùng.png",
     "title": "Lá thư cuối cùng",
     "vi": [
-     "Lá thư cuối cùng của Liệt sĩ Nguyễn Đắc Lượng gửi người anh trai. – Ảnh tư liệu BT Tăng Thiết Giáp."
+     "Lá thư cuối cùng của Liệt sĩ Nguyễn Đắc Lượng gửi người anh trai."
     ],
     "en": [
-     "The last letter from Martyr Nguyễn Đắc Lượng sent to his older brother. – Archival photo from the Armored Forces Museum"
+     "The last letter from Martyr Nguyễn Đắc Lượng sent to his older brother."
     ],
     "credit": "Ảnh tư liệu Bảo tàng Tăng thiết giáp",
     "audio": {
-     "vi": "assets/giong/vi-a44769794f78.mp3",
-     "en": "assets/giong/en-e230a64e273c.mp3"
+     "en": "assets/giong/en-ff6535623e67.mp3"
     }
    },
    {
@@ -683,6 +680,7 @@ export const GALLERIES = [
      "The Đăk Tô – Tân Cảnh Victory Historical Site (Đăk Tô District, Kon Tum Province) was designated as a Special National Monument by the Prime Minister (under Decision No. 2499/QĐ-TTg, dated December 22, 2016).",
      "On January 18, 2022, the Prime Minister signed Decision No. 93/QĐ-TTg adding the Historical Sites of Hill 1015 and Hill 1049, in Sa Thầy District and Đắk Tô District, Kon Tum Province, to the Special National Monument of the Đắk Tô – Tân Cảnh Victory Site."
     ],
+    "credit": "Ảnh do Đoàn trường THCS 24 Tháng 4 cung cấp.",
     "audio": {
      "vi": "assets/giong/vi-c178f52ef448.mp3",
      "en": "assets/giong/en-b6ccca4925d0.mp3"
